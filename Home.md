@@ -13,3 +13,21 @@ Initial (MVP) feature set:
     1. Block viewer
     2. Drill down into blocks
 
+Subsequent extensions (we are looking for feedback on the importance and other suggested features here!)
+
+1. List streams
+2. Create streams
+3. Publish Drupal data through streams
+    1. User database
+    2. Images
+    3. Static text content
+    4. Blog posts and comments
+4. GDPR issues
+5. Security issues
+    1. Address/key dumps
+    2. Passphrase locked wallets
+    3. In-memory wallets
+    4. Cold-storage
+6. Multiple users for same node
+7. Separate Drupal modules for MultiDasher functionality
+
