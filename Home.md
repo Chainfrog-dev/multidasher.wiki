@@ -1,6 +1,10 @@
-Welcome to the MultiDasher wiki!
+# Welcome to the MultiDasher wiki!
 
-Initial (MVP) feature set:
+## Instalation of MultiDasher on a virtual machine
+
+See the [Vagrant Setup Instructions](https://github.com/Chainfrog-dev/multidasher/wiki/Vagrant-Demo-Environment) for a step by step guide.
+
+## Initial proposal (MVP) feature set:
 
 1. Joining chains
 2. Creating chains
