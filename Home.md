@@ -2,7 +2,7 @@
 
 ## Instalation of MultiDasher on a virtual machine
 
-See the [Vagrant Setup Instructions](https://github.com/Chainfrog-dev/multidasher/wiki/Vagrant-Demo-Environment) for a step by step guide.
+See the [Vagrant Setup Instructions](https://github.com/Chainfrog-dev/multidasher/wiki/Vagrant-Setup-Instructions) for a step by step guide.
 
 ## Initial proposal (MVP) feature set:
 
