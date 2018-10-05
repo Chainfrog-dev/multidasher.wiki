@@ -17,9 +17,20 @@ If you don't want to install all the MultiDasher packages and programs on your s
 
 You should now have all the required bits and pieces to run a virtual Ubuntu 18.04 server in headless mode on your machine.
 
-Start your virtual machine and ssh into it using the following:
+Start your virtual box and ssh into it using the following:
 
         $ vagrant up
         $ vagrant ssh
 
-Stop the virtual machine with 'vagrant halt'.
+(Stop the virtual machine with `vagrant halt`.)
+
+From here you can add the default Ubuntu repositories and clone MultiDasher into your new virtual box, as follows:
+
+        vagrant@ubuntu-xenial:~$ sudo add-apt-repository main
+        vagrant@ubuntu-xenial:~$ sudo add-apt-repository universe
+        vagrant@ubuntu-xenial:~$ sudo add-apt-repository restricted
+        vagrant@ubuntu-xenial:~$ sudo add-apt-repository multiverse
+        vagrant@ubuntu-xenial:~$ sudo apt-get update
+        vagrant@ubuntu-xenial:~$ git clone https://github.com/Chainfrog-dev/multidasher.git
+
+Then run the installer, as detailed in the README.md document.
