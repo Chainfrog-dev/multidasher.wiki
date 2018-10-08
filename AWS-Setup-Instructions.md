@@ -1,0 +1,1 @@
+1. Sign up for a free tier AWS account at [AWS](http://aws.amazon.com/).
