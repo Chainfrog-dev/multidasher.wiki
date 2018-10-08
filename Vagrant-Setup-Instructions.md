@@ -1,6 +1,6 @@
 If you don't want to install all the MultiDasher packages and programs on your system, we recommend you either use a cloud Ubuntu instance (we use DigitalOcean), or run a virtual Ubuntu 18.04 environment on your machine using VirtualBox and Vagrant. To do the latter, follow these steps:
 
-1. Install VirtualBox
+1. Install VirtualBox. This requires Ubuntu's multiverse repository (Software & Updates, first tab, fourth checkbox) to be enabled.
 
         $ sudo apt-get install virtualbox
 
