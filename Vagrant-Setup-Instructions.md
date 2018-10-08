@@ -29,3 +29,5 @@ From here you can add the default Ubuntu repositories and clone MultiDasher into
         vagrant@ubuntu-xenial:~$ git clone https://github.com/Chainfrog-dev/multidasher.git
 
 Then run the installer, as detailed in the README.md document.
+
+Note: if you vagrant box gets stuck, often `vboxmanage startvm <vm-uuid> --type emergencystop` is a solution.
