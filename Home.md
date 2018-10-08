@@ -2,7 +2,13 @@
 
 ## Instalation of MultiDasher on a virtual machine
 
-See the [Vagrant Setup Instructions](https://github.com/Chainfrog-dev/multidasher/wiki/Vagrant-Setup-Instructions) for a step by step guide.
+As enabling a MultiDasher instance to connect out through personal firewalls and ensuring IP routing is conducted correctly requires some networking knowledge, we recommend you start with a virtual machine.
+
+Amazon Web Services provides free cloud servers for personal use.
+
+Other cloud service providers exist, for example DigitalOcean and Microsoft Azure.
+
+If you want to use MultiDasher on your own machine, we recommend a virtual box, for example using Vagrant. See the [Vagrant Setup Instructions](https://github.com/Chainfrog-dev/multidasher/wiki/Vagrant-Setup-Instructions) for a step by step guide.
 
 ## Initial proposal (MVP) feature set:
 
