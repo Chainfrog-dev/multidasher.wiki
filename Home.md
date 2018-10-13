@@ -4,7 +4,7 @@
 
 As enabling a MultiDasher instance to connect out through personal firewalls and ensuring IP routing is conducted correctly requires some networking knowledge, we recommend you start with a virtual machine.
 
-Amazon Web Services provides free cloud servers for personal use. The easiest way to get started is probably to go to [AWS](https://github.com/Chainfrog-dev/multidasher/wiki/AWS-Setup-Instructions).
+Amazon Web Services provides free cloud servers for personal use. The easiest way to get started is probably to go to the [AWS Setup Instructions](https://github.com/Chainfrog-dev/multidasher/wiki/AWS-Setup-Instructions).
 
 Other cloud service providers exist, for example DigitalOcean and Microsoft Azure.
 
