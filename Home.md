@@ -41,3 +41,10 @@ Subsequent extensions (we are looking for feedback on the importance and other s
 6. Multiple users for same node
 7. Separate Drupal modules for MultiDasher functionality
 
+## TODO: Feature Voting
+
+It is our intention to launch MultiDasher with a connection to a blockchain called Frogchain, which
+will have voting tokens. Each feature should have its own Wiki page, with an address. Sending voting
+tokens to a feature address allows participants to register their interest in future feature
+development (and uses a blockchain!).
+
