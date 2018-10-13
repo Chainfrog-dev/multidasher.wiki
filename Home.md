@@ -1,4 +1,4 @@
-# Welcome to the MultiDasher wiki!
+# Welcome to the MultiDasher Wiki!
 
 ## Instalation of MultiDasher on a virtual machine
 
