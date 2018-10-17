@@ -25,19 +25,14 @@ The project maintainers will regularly inspect the vote tally, and make further 
 * [Automating joining chains](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Automating-Joining-Chains)
 * [Creating chains](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Creating-Chains)
 * [Viewing and granting chain permissions](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Viewing-and-Granting-Chain-Permissions)
-
 * [Asset management](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Asset-Management)
-
 * [Chain visualizer](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Chain-Visualizer)
-
 * [Managing data streams](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Managing-Data-Streams)
 * [Publish Drupal data through streams](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Publish-Drupal-Data-Through-Streams)
-
 * [GDPR issues](https://github.com/Chainfrog-dev/multidasher/wiki/FP:GDPR-Issues)
 * [Security issues](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Security-Issues)
 * [Multiple users for same node](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Multiple-Users-For-Same-Node)
 * [Separate Drupal modules for MultiDasher functionality](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Separate-Drupal-modules-for-MultiDasher-functionality)
-
 * [Documentation](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Documentation)
 * [Test automation](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Test-Automation)
 
