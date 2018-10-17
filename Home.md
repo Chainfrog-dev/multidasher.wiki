@@ -2,7 +2,7 @@
 
 ## Instalation of MultiDasher on a virtual machine
 
-As enabling a MultiDasher instance to connect out through personal firewalls and ensuring IP routing is conducted correctly requires some networking knowledge, we recommend you start with a virtual machine.
+Enabling a MultiDasher instance to connect out through personal firewalls and ensuring IP routing is conducted correctly requires some networking knowledge, so we recommend you start with a virtual machine.
 
 Amazon Web Services provides free cloud servers for personal use. The easiest way to get started is probably to go to the [AWS Setup Instructions](https://github.com/Chainfrog-dev/multidasher/wiki/AWS-Setup-Instructions).
 
@@ -16,28 +16,28 @@ As Drupal comes with a lot of scaffolding, the [Where Is The Code](https://githu
 
 ## Initial proposal (MVP) feature set:
 
-As MultiDasher is a blockchain project, it makes sense to us to use digital assets to track all sorts of things. When you sign up you should receive some "votes" assets that you can send to feature addresses, in order to vote for the next feature that should be added. Each feature has it's own page (starting with FP:), and an address at the bottom that you can send votes to.
+MultiDasher is a blockchain project, it makes sense to us to use digital assets to track all sorts of things. When you sign up you should receive some "votes" assets that you can send to feature addresses, in order to vote for the next feature that should be added. Each feature has it's own page (starting with FP:), and an address at the bottom that you can send votes to.
 
 The project maintainers will regularly inspect the vote tally, and make further development decisions based on this. We can't guarantee that a feature with the most votes will be developed first, but we'll give it significant weight during deliberations.
 
 ## Feature List
 
-[Automating joining chains](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Automating-Joining-Chains)
-[Creating chains](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Creating-Chains)
-[Viewing and granting chain permissions](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Viewing-and-Granting-Chain-Permissions)
+* [Automating joining chains](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Automating-Joining-Chains)
+* [Creating chains](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Creating-Chains)
+* [Viewing and granting chain permissions](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Viewing-and-Granting-Chain-Permissions)
 
-[Asset management](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Asset-Management)
+* [Asset management](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Asset-Management)
 
-[Chain visualizer](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Chain-Visualizer)
+* [Chain visualizer](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Chain-Visualizer)
 
-[Managing data streams](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Managing-Data-Streams)
-[Publish Drupal data through streams](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Publish-Drupal-Data-Through-Streams)
+* [Managing data streams](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Managing-Data-Streams)
+* [Publish Drupal data through streams](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Publish-Drupal-Data-Through-Streams)
 
-[GDPR issues](https://github.com/Chainfrog-dev/multidasher/wiki/FP:GDPR-Issues)
-[Security issues](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Security-Issues)
-[Multiple users for same node](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Multiple-Users-For-Same-Node)
-[Separate Drupal modules for MultiDasher functionality](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Separate-Drupal-modules-for-MultiDasher-functionality)
+* [GDPR issues](https://github.com/Chainfrog-dev/multidasher/wiki/FP:GDPR-Issues)
+* [Security issues](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Security-Issues)
+* [Multiple users for same node](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Multiple-Users-For-Same-Node)
+* [Separate Drupal modules for MultiDasher functionality](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Separate-Drupal-modules-for-MultiDasher-functionality)
 
-[Documentation](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Documentation)
-[Test automation](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Test-Automation)
+* [Documentation](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Documentation)
+* [Test automation](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Test-Automation)
 
