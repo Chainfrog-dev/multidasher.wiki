@@ -1,3 +1,3 @@
 # Documentation
 
-Voting address: 1GZc5roQWgiPSz2TYi5bTWLsPoNmGWojN7Vwu
+Voting address: 1FoRDhyFFy3U433x2Bo5PAvBacoVDfrASpakPa
