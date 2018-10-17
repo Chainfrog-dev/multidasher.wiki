@@ -1,3 +1,3 @@
 # Publish Drupal Data Through Streams
 
-Voting address: 1ZyViqwi4MnoKfPwEv2tAg2PfxoYoTtE55gARJ
+Voting address: 1JiW8Hjc7LozGvqBoU8peLYvx1ZNKZ4Q8Yh77V
