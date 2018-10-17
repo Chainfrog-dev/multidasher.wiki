@@ -1,3 +1,3 @@
 # Asset Management
 
-Voting address: 1iPVYCyxXvimLjQCANu6bbT8HNkFr6RwPgph7
+Voting address: 18mGY56pE8SQKyucKg2DrjS4v6txQx5ztGWgsJ
