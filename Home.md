@@ -10,41 +10,34 @@ Other cloud service providers exist, for example DigitalOcean and Microsoft Azur
 
 If you want to use MultiDasher on your own machine, we recommend a virtual box, for example using Vagrant. See the [Vagrant Setup Instructions](https://github.com/Chainfrog-dev/multidasher/wiki/Vagrant-Setup-Instructions) for a step by step guide.
 
+## Starting to Contribute
+
+As Drupal comes with a lot of scaffolding, the [Where Is The Code](https://github.com/Chainfrog-dev/multidasher/wiki/Where-Is-The-Code%3F) page can help you get started by explaining where the actually nuts-and-bolts of the system are.
+
 ## Initial proposal (MVP) feature set:
 
-1. Joining chains
-2. Creating chains
-3. Viewing and granting permissions
-4. Asset management
-    1. Create assets
-    2. List assets
-    3. Transfer assets
-5. Chain visualizer
-    1. Block viewer
-    2. Drill down into blocks
+As MultiDasher is a blockchain project, it makes sense to us to use digital assets to track all sorts of things. When you sign up you should receive some "votes" assets that you can send to feature addresses, in order to vote for the next feature that should be added. Each feature has it's own page (starting with FP:), and an address at the bottom that you can send votes to.
 
-Subsequent extensions (we are looking for feedback on the importance and other suggested features here!)
+The project maintainers will regularly inspect the vote tally, and make further development decisions based on this. We can't guarantee that a feature with the most votes will be developed first, but we'll give it significant weight during deliberations.
 
-1. List streams
-2. Create streams
-3. Publish Drupal data through streams
-    1. User database
-    2. Images
-    3. Static text content
-    4. Blog posts and comments
-4. GDPR issues
-5. Security issues
-    1. Address/key dumps
-    2. Passphrase locked wallets
-    3. In-memory wallets
-    4. Cold-storage
-6. Multiple users for same node
-7. Separate Drupal modules for MultiDasher functionality
+## Feature List
 
-## TODO: Feature Voting
+[Automating joining chains](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Automating-Joining-Chains)
+[Creating chains](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Creating-Chains)
+[Viewing and granting chain permissions](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Viewing-and-Granting-Chain-Permissions)
 
-It is our intention to launch MultiDasher with a connection to a blockchain called Frogchain, which
-will have voting tokens. Each feature should have its own Wiki page, with an address. Sending voting
-tokens to a feature address allows participants to register their interest in future feature
-development (and uses a blockchain!).
+[Asset management](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Asset-Management)
+
+[Chain visualizer](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Chain-Visualizer)
+
+[Managing data streams](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Managing-Data-Streams)
+[Publish Drupal data through streams](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Publish-Drupal-Data-Through-Streams)
+
+[GDPR issues](https://github.com/Chainfrog-dev/multidasher/wiki/FP:GDPR-Issues)
+[Security issues](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Security-Issues)
+[Multiple users for same node](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Multiple-Users-For-Same-Node)
+[Separate Drupal modules for MultiDasher functionality](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Separate-Drupal-modules-for-MultiDasher-functionality)
+
+[Documentation](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Documentation)
+[Test automation](https://github.com/Chainfrog-dev/multidasher/wiki/FP:Test-Automation)
 
