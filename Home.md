@@ -16,7 +16,7 @@ As Drupal comes with a lot of scaffolding, the [Where Is The Code](https://githu
 
 ## Initial proposal (MVP) feature set:
 
-MultiDasher is a blockchain project, it makes sense to us to use digital assets to track all sorts of things. When you sign up you should receive some "votes" assets that you can send to feature addresses, in order to vote for the next feature that should be added. Each feature has it's own page (starting with FP:), and an address at the bottom that you can send votes to.
+MultiDasher is a blockchain project, so it makes sense to us to use digital assets to track all sorts of things. When you sign up you should receive some "votes" assets that you can send to feature addresses, in order to vote for the next feature that should be added. Each feature has it's own page (starting with FP:), and an address at the bottom that you can send votes to.
 
 The project maintainers will regularly inspect the vote tally, and make further development decisions based on this. We can't guarantee that a feature with the most votes will be developed first, but we'll give it significant weight during deliberations.
 
