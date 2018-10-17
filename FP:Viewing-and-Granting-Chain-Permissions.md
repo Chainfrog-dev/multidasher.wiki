@@ -1,3 +1,3 @@
 # Viewing and Granting Chain Permissions
 
-Voting address: 14g8UK1YGisbWGhpkYmG1oCDNpenzn611mbrYY
+Voting address: 1aYxhVaQWVgd5z3zB5dTx5bj2jq2SRes9wJriK
