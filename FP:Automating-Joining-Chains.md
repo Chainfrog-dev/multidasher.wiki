@@ -1,3 +1,3 @@
 # Automating Joining Chains
 
-Voting address: 1Gx3wd9FQtkcLqx7QS7zFdFCbuQ3MP8qNNUCn2
+Voting address: 117j9aB1HxUbYs91yysiPyiZUvg9puFaqbooz5
