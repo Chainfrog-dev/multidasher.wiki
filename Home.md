@@ -1,12 +1,12 @@
 # Welcome to the MultiDasher Wiki!
 
-## Instalation of MultiDasher on a virtual machine
+## Installation of MultiDasher on a virtual machine
 
 Enabling a MultiDasher instance to connect out through personal firewalls and ensuring IP routing is conducted correctly requires some networking knowledge, so we recommend you start with a virtual machine.
 
 Amazon Web Services provides free cloud servers for personal use. The easiest way to get started is probably to go to the [AWS Setup Instructions](https://github.com/Chainfrog-dev/multidasher/wiki/AWS-Setup-Instructions).
 
-Other cloud service providers exist, for example DigitalOcean and Microsoft Azure.
+Other cloud service providers exist, for example, DigitalOcean and Microsoft Azure.
 
 If you want to use MultiDasher on your own machine, we recommend a virtual box, for example using Vagrant. See the [Vagrant Setup Instructions](https://github.com/Chainfrog-dev/multidasher/wiki/Vagrant-Setup-Instructions) for a step by step guide.
 
@@ -16,7 +16,7 @@ As Drupal comes with a lot of scaffolding, the [Where Is The Code](https://githu
 
 ## Initial proposal (MVP) feature set:
 
-MultiDasher is a blockchain project, so it makes sense to us to use digital assets to track all sorts of things. When you sign up you should receive some "votes" assets that you can send to feature addresses, in order to vote for the next feature that should be added. Each feature has it's own page (starting with FP:), and an address at the bottom that you can send votes to.
+MultiDasher is a blockchain project, so it makes sense to us to use digital assets to track all sorts of things. When you sign up you should receive some "votes" assets that you can send to feature addresses, in order to vote for the next feature that should be added. Each feature has its own page (starting with FP:), and an address at the bottom that you can send votes to.
 
 The project maintainers will regularly inspect the vote tally, and make further development decisions based on this. We can't guarantee that a feature with the most votes will be developed first, but we'll give it significant weight during deliberations.
 
