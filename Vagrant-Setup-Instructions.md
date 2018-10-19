@@ -30,6 +30,8 @@ From here you can add the default Ubuntu repositories and clone MultiDasher into
 
 Then run the installer, as detailed in the README.md document.
 
+When you want to stop Multidasher, exit the vagrant shell, and then enter `vagrant halt`.
+
 ## Helpful hints
 
 * if you vagrant box gets stuck, often `vboxmanage startvm <vm-uuid> --type emergencystop` is a solution.
