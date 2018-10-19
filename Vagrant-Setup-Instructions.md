@@ -30,4 +30,8 @@ From here you can add the default Ubuntu repositories and clone MultiDasher into
 
 Then run the installer, as detailed in the README.md document.
 
-Note: if you vagrant box gets stuck, often `vboxmanage startvm <vm-uuid> --type emergencystop` is a solution.
+## Helpful hints
+
+* if you vagrant box gets stuck, often `vboxmanage startvm <vm-uuid> --type emergencystop` is a solution.
+
+* copy files from your local machine to your vagrant image using `cat myfile.txt | vagrant ssh -c 'cat - > myfile.txt'`
