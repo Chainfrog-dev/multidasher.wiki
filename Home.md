@@ -2,6 +2,8 @@
 
 MultiDasher is a Drupal system (currently with an Angular front-end) that connects to a MultiChain backend. It allows you to deploy and manage blockchains using a graphical interface.
 
+See [Status](https://github.com/Chainfrog-dev/multidasher/wiki/Status) for the current state of the software.
+
 ## Installation of MultiDasher on a virtual machine
 
 Enabling a MultiDasher instance to connect out through personal firewalls and ensuring IP routing is conducted correctly requires some networking knowledge, so we recommend you start with a virtual machine.
