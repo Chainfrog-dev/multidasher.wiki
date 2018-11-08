@@ -5,3 +5,5 @@
 2. SSH into your instance.
 
 3. Follow the installation instructions in the README.md.
+
+Note: AWS free tier devices currently are underpowered for Angular compilation.
